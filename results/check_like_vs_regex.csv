@@ -1,0 +1,5 @@
+termino,n_con_like,n_con_limites_palabra,n_cant_wait,n_resenas_train
+but,375274,369883,,650000
+service (texto SIN limpiar),197420,184942,,650000
+service (texto limpio),197420,193357,,650000
+wait,138185,62386,6336,650000

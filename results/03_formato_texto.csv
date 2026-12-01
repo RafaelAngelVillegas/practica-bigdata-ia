@@ -1,0 +1,3 @@
+split,n_resenas,n_con_barra_n_literal,pct_con_barra_n_literal,n_con_comilla_escapada,n_con_salto_real,n_con_no_ascii
+test,50000,25130,50.26,9047,0,0
+train,650000,325654,50.1,116943,0,0

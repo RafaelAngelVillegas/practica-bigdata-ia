@@ -1,0 +1,7 @@
+caso,n_textos,n_resenas_afectadas
+exacto: presentes en train y en test,0,0
+exacto: repetidos dentro de test,0,0
+exacto: repetidos dentro de train,0,0
+normalizado: mismo texto con estrellas distintas,31,63
+normalizado: presentes en train y en test,24,49
+normalizado: repetidos (cualquier split),137,277

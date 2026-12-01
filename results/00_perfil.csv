@@ -1,0 +1,3 @@
+split,n_resenas,n_text_null,n_text_vacio,n_label_null,label_min,label_max,n_labels_distintos
+test,50000,0,0,0,0,4,5
+train,650000,0,0,0,0,4,5

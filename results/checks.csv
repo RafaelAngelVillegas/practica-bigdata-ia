@@ -1,0 +1,26 @@
+comprobacion,esperado,obtenido,estado
+01 suma por estrellas = total test,50000,50000,OK
+01 suma por estrellas = total train,650000,650000,OK
+"04 n = 01 n (test, 1*)",10000,10000,OK
+"04 n = 01 n (test, 2*)",10000,10000,OK
+"04 n = 01 n (test, 3*)",10000,10000,OK
+"04 n = 01 n (test, 4*)",10000,10000,OK
+"04 n = 01 n (test, 5*)",10000,10000,OK
+"04 n = 01 n (train, 1*)",130000,130000,OK
+"04 n = 01 n (train, 2*)",130000,130000,OK
+"04 n = 01 n (train, 3*)",130000,130000,OK
+"04 n = 01 n (train, 4*)",130000,130000,OK
+"04 n = 01 n (train, 5*)",130000,130000,OK
+05 suma n = total train,650000,650000,OK
+06 suma n = train sin textos vacíos,650000,650000,OK
+07 suma n = train sin textos vacíos,650000,650000,OK
+Python = SQL en 'limpieza' (muestra de 5000 reseñas de train; filas distintas),0,0,OK
+Python = SQL en 'n_words' (muestra de 5000 reseñas de train; filas distintas),0,0,OK
+Python = SQL en 'n_excl' (muestra de 5000 reseñas de train; filas distintas),0,0,OK
+Python = SQL en 'espera' (muestra de 5000 reseñas de train; filas distintas),0,0,OK
+Python = SQL en 'servicio' (muestra de 5000 reseñas de train; filas distintas),0,0,OK
+Python = SQL en 'comida' (muestra de 5000 reseñas de train; filas distintas),0,0,OK
+Python = SQL en 'precio' (muestra de 5000 reseñas de train; filas distintas),0,0,OK
+Python = SQL en 'conflicto' (muestra de 5000 reseñas de train; filas distintas),0,0,OK
+Python = SQL en 'contraste' (muestra de 5000 reseñas de train; filas distintas),0,0,OK
+reseñas de train con palabras pegadas por «\n» (letra\nletra) en el texto SIN limpiar,informativo,279990,INFO

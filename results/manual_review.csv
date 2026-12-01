@@ -1,0 +1,101 @@
+tema,review_id,stars,fragmento,correcto,nota
+servicio,16565,1, food is just ok and the service may be the worst in the city,s,
+servicio,36216,1, the waiter spilled wine on my friends pants,s,
+servicio,108570,1, definitely not happy with this very poor service,s,
+servicio,117482,1," the waitress comes over once to greet them, they aren't ready to order so she brings them water",s,
+servicio,154008,2, service was slow and not everything was delivered as ordered,s,
+servicio,158539,2,no lumpia on the menu but at least some of the employees cracked a smile today,s,
+servicio,160746,2," the staff is not helpful, not friendly",s,
+servicio,254249,2," while we were seated right away, we didn't get a server for at least twenty minutes",s,
+servicio,269479,3, this place does not rate higher due to being a little dirty and bad wait staff,s,
+servicio,269580,3, i stood on line for like an hour plus and when i finally sat down the server came by frequently,s,
+servicio,273340,3, but the service is bad,s,
+servicio,366240,3, the menu isn't terrible and the service is good,s,
+servicio,425818,4," the service, however, is a bit lacking",s,
+servicio,432897,4, but the food is good and i usually get a friendly server,s,
+servicio,455672,4," they are fairly new, so i can tell the staff is still learning in the works",s,
+servicio,474690,4, the food is good and the service is usually good,s,
+servicio,537327,5,debbie is a professional and she delivers a quality service,s,
+servicio,594270,5, we never had indian food before and our server made excellent suggestions and was very knowledgeable about the menu,s,
+servicio,629683,5,"this space is fantastic, great prices and great service",s,
+servicio,631410,5, she had dietary limitations and explained to the server what she wanted,s,
+comida,16565,1, food is just ok and the service may be the worst in the city,s,
+comida,36216,1, then later in the meal a different server spilled a coke,n,'meal' como ocasión; habla del servicio
+comida,96889,1," pitchers of swill and bad bar food just didn't cut it for this yelper, neither did watching sports or hanging out here",s,
+comida,117482,1," it looks like a decent neighborhood bar with cheap drinks and greasy food, exactly the kind of place we are trying to find except it would be nice to actually get drinks and food",s,
+comida,131348,2,"3 stars for the place, 2 stars for the food",s,
+comida,158539,2, the meal was so-so,s,
+comida,207435,2, and it has a very strong taste of the pork fat,s,
+comida,254249,2, the food took at least another twenty minutes to arrive,n,"habla del retraso, no de la comida"
+comida,269580,3," thus, the quality of the food was not necessarily better but it was ""superior"" in the subjective high-end realm of taste",s,
+comida,273340,3, the food is great,s,
+comida,280703,3,food is excellent albeit a bit pricey,s,
+comida,328124,3, but its not a meal,s,
+comida,425818,4, this place has great ethiopian food,s,
+comida,432897,4, it use to be a hit or miss on the food but now i just order 1 thing,s,
+comida,455672,4," not sure what's in the granola & honey, but it was delicious",s,
+comida,474690,4, the food is good and the service is usually good,s,
+comida,594270,5, we never had indian food before and our server made excellent suggestions and was very knowledgeable about the menu,s,
+comida,631410,5, her meal was beyond her expectations and was delicious,s,
+comida,642911,5," the fish is fresh, delicious and served with a smile",s,
+comida,645039,5," i also love the trek energy bars, i could eat these 24-7 they are so tasty",s,
+precio,26985,1, and she used cheap eyelashes that look like nasty hair plugs,n,"'cheap' = mala calidad, no precio"
+precio,31107,1," anyway, i won't be back, its not worth the annoyance of trying to beg for someone to help",n,'not worth the annoyance': no es precio
+precio,36216,1, if you are trying to cut corners i suggest you raise your prices,s,
+precio,117482,1," it looks like a decent neighborhood bar with cheap drinks and greasy food, exactly the kind of place we are trying to find except it would be nice to actually get drinks ",s,
+precio,203511,2,not worth the money,s,
+precio,230478,2, also they charged us for my nephew who should have been free and even ice tea was not included in the brunch price,s,
+precio,236941,2," the past few times i've tried to get a room there, the rooms have been ridiculously expensive so i ended up staying elsewhere",s,
+precio,254249,2, it was so small that it made the price offensive -- and it wasn't even that good,s,
+precio,269580,3," i enjoyed the crab and the carrot cake, and everything tasted like ""expensive"" rather than rich and hearty",n,'expensive' describe el sabor
+precio,311242,3, this was my 1st invisalign consult i'd had so i didn't know much about cost yet,s,
+precio,371565,3, - it was clean - great price - great location when we booked this hotel we knew it was nothing fancy and that was fine with us,s,
+precio,388646,3," but table prices go up they have a great shopping center, but can have more of a variety in resturant choices",s,
+precio,425818,4, their prices are also comparable,s,
+precio,455672,4, the price was between $7-8 for the small bowl,s,
+precio,494242,4, my two friends and i all enjoyed the happy hour prices available until 7 all weekend,s,
+precio,509276,4, the food was really good for the price,s,
+precio,537327,5, her prices are very competitive,s,
+precio,576464,5," the price is typical, the service is great, & the food is awesome",s,
+precio,594270,5, the prices are very reasonable and our food came out pretty fast,s,
+precio,629683,5,"this space is fantastic, great prices and great service",s,
+espera,16565,1, we waited for quite some time before we were even greeted,s,
+espera,26287,1," even after hours, dj, security and friends do not know how to manage their job",n,'after hours'
+espera,31107,1," unlike at petsmart, where people are always waiting to help",n,'waiting to help' = dispuestos a ayudar
+espera,117482,1, my friend and i patiently wait while thinking when she is finished her life vomit she will come take our order,s,
+espera,161539,2," it took a few minutes to even be acknowledged at the bar, with 3 people behind it",s,
+espera,170269,2,"i ordered two pizzas, and i have been waiting here for over an hour",s,
+espera,187492,2, the wait to order was looonnng,s,
+espera,254249,2," while we were seated right away, we didn't get a server for at least twenty minutes",s,
+espera,269580,3, i stood on line for like an hour plus and when i finally sat down the server came by frequently,s,
+espera,273340,3, he let us wait and never come by and ask how we are,s,
+espera,280703,3, will not return during lunch or dinner hour unless some acoustical treatment is installed,n,'dinner hour'
+espera,388646,3," after hours, they have hot go go dancers dancing near casino tables, called the pleasure pit",n,'after hours'
+espera,417121,4,"great beer selection, great happy hour, and awesome atmosphere",n,'happy hour'
+espera,455672,4, it took at least 10 minutes to make the bowl,s,
+espera,492697,4, this is the type of coffee shop i'd love to spend hours at if i wasn't sucked into the corporate world,n,'spend hours at' = estar a gusto
+espera,494242,4, my two friends and i all enjoyed the happy hour prices available until 7 all weekend,n,'happy hour'
+espera,574142,5, all three times i was there i was waited on by the same younger man,n,'waited on' = atendido
+espera,576464,5, for waiting 5 minutes they brought out edmame,s,
+espera,583166,5," now i don't have to drive some 45 minutes, completely annoyed, to hendo-land when i want to see a movie in style",n,'drive 45 minutes'
+espera,644639,5, the last and only time i tried to get a bowl the wait was half an hour at 2pm in the dead heat of the summer,s,
+conflicto,8677,1, her manager came over and told her just to do it,n,no se ve conflicto
+conflicto,17654,1,every time i come here the staff is so rude,s,
+conflicto,37469,1, it then took getting a manager to get our waters,s,
+conflicto,93437,1," the manager said it was sprayed a few days earlier, which made the roaches to come out and more active",s,
+conflicto,140034,2," another slight issue i had was the fact that the waiter messed up my order, but the manager gladly replaced it free-of-charge for me, and gave me her humble apologies",s,
+conflicto,180016,2, staff is rude ,s,
+conflicto,194180,2, the bouncers were rude and harsh,s,
+conflicto,230478,2, the server we had was sweet and attentive but the serving staff at the buffet were rude and presentation was not important to them at all,s,
+conflicto,292889,3, as a salon manager i know customer service is #1,n,'as a salon manager' (autora)
+conflicto,324537,3,""" how rude",s,
+conflicto,354795,3, i thought it was kinda rude to assume i was a foreign tourist not knowing about tipping,s,
+conflicto,363650,3," so after one beer and a food order that they couldn't even get right, i summoned a manager and complained",s,
+conflicto,390248,4, we were then handed to the very capable hands of a function manager - she took our coats and sat us down,n,'function manager' presentado bien
+conflicto,390586,4," our server don was great, and the manager came by and asked how everything was and offered us some coupons for our next visit",n,manager amable
+conflicto,442058,4," at first, i thought about leaving but one of the guys that seemed to be the manager greeted me right away and asked what i wanted while analyzing my hair",n,manager atiende bien
+conflicto,458156,4, i was going to ask about that but the owner/manager seemed really busy,n,"manager ocupado, sin queja"
+conflicto,540088,5," last time i was there, food took an hour, but manager ensured that we would be seated and served immediately during our next visit",s,
+conflicto,575975,5,"a professional aaaaauuuuuditioner (heh, heh), then switched roles, moved into arts administration, and became a company manager for two different regional theatres, one in chicago then one in arizona",n,'company manager' (biografía)
+conflicto,607111,5," or so prior to let her know that we were unfortunately down 2 people and she said that while wouldn't be able to get a refund, we'd be getting a gift certificate for the amount",n,"política de reembolso, sin conflicto"
+conflicto,628454,5," the manager,wayne helped us as well, and the service couldn't have been better",n,manager ayuda
