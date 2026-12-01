@@ -13,7 +13,7 @@ DuckDB y Claude Code. Pregunta y subpreguntas en [question.md](question.md); res
 
 ## Repetir el análisis paso a paso
 Todos los comandos, desde la raíz del repositorio (funcionan igual en PowerShell, macOS y Linux).
-En Windows, los pasos 1-5 también se pueden lanzar con doble clic en `1_preparar_datos.bat`
+En Windows, los pasos 1-5 también se pueden lanzar con doble clic en `scripts/preparar_windows.bat`
 (deja la salida en `ejecucion.log`).
 
 ```bash
@@ -84,6 +84,7 @@ Abre Claude Code siempre en la raíz del repositorio para que lea `CLAUDE.md` y 
 | `scripts/checks.py` | Comprobaciones independientes → `results/checks.csv` |
 | `scripts/sample_manual_review.py` | Muestra para revisión manual → `results/manual_review.csv` |
 | `scripts/summarize_manual_review.py` | Aciertos por tema y estrella → `results/manual_review_resumen.csv` |
+| `scripts/preparar_windows.bat` | Pasos 1-5 con doble clic en Windows |
 | `scripts/make_mcp_config.py` | Crea `.mcp.json` con la ruta absoluta (opcional) |
 | `queries/` | Una consulta SQL por resultado, numeradas |
 | `results/` | Resultados que respaldan cada cifra del informe |
